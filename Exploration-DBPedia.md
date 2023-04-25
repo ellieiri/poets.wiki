@@ -22,4 +22,8 @@ ORDER BY ?birthDate
 
 Résultat en format CSV : [sparql_2023-04-25_17-33-37Z.csv](https://github.com/ellieiri/poets/files/11325256/sparql_2023-04-25_17-33-37Z.csv)
 
+# Pour l'exercice : assurances maladies
+
+Data disponible en csv : [insurance.csv](https://github.com/ellieiri/poets/files/11325267/insurance.csv)
+
 
