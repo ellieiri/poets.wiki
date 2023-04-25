@@ -1,3 +1,5 @@
+# Les poètes
+
 Les requêtes SPARQL sur le point d'accès: https://dbpedia.org/sparql
 
 ## Les propriétés avec effectifs
